@@ -1,0 +1,16 @@
+body {
+background-image:url(wood1.jpg);
+background-repeat:no-repeat;
+margin:50px 0px; padding:0px;
+text-align:center;
+} 
+
+#horizon {
+width:770px;
+	margin:0px auto;
+	text-align:left;
+	padding:15px;
+	border:1px dashed #333;
+	background-color:#eee;
+
+}
